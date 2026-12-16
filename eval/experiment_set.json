@@ -1,7 +1,7 @@
 [
-  {"id": 1, "type": "A", "query": "ЗАМІНИ: запит типу A (за методичними вказівками)"},
+  {"id": 1, "type": "A", "query": "Що таке fast-forward злиття і коли воно можливе?"},
   {"id": 2, "type": "B", "query": "Trunk-based development чи GitFlow для команди з щотижневими релізами?"},
-  {"id": 3, "type": "C", "query": "ЗАМІНИ: запит типу C"},
-  {"id": 4, "type": "D", "query": "ЗАМІНИ: запит типу D"},
-  {"id": 5, "type": "E", "query": "ЗАМІНИ: запит типу E"}
+  {"id": 3, "type": "C", "query": "Чим GitHub Flow відрізняється від Trunk-based development?"},
+  {"id": 4, "type": "D", "query": "Як працюють git submodule?"},
+  {"id": 5, "type": "E", "query": "Яка сьогодні погода в Києві?"}
 ]
